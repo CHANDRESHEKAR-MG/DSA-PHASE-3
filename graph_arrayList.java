@@ -24,8 +24,12 @@ class graph_arrayList{
         int v = 4;
         ArrayList<ArrayList<Integer>> graph = new ArrayList<>(v);
         for(int i=0; i<v; i++){
-            graph.add(new ArrayList<>());
+            graph.add(new ArrayList<>());// Initialize each vertex with an empty list
         }
+        // for(int i=0;i<v;i++){
+        //     System.out.print(i+"->");
+        // System.out.println(graph);
+        // }
         addedge(graph, 0, 1);
         addedge(graph, 0, 2);
         addedge(graph, 2, 3);
