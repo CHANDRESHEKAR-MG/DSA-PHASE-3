@@ -94,6 +94,6 @@ public class MinHeapLearning {
             System.out.print(minHeap.removeMin() + " ");
         }
         System.out.println();
-        
+          
     }
 }
