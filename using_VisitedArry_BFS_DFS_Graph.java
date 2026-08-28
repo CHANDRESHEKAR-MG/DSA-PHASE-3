@@ -12,9 +12,10 @@ class using_VisitedArry_BFS_DFS_Graph {
        q.add(src);
        vis[src] = true;
        while(!q.isEmpty()){
-        int v=q.poll();
+        int v=q.poll(); // Remove the front element from the queue 
+        //int v=q.offer(v)   // Get the front element of the queue without removing it
         System.out.print(v+" ");
-        for(int i=0;i<graph.get(v).size();i++){
+        for(int i=0;i<graph.get(v).size();i++){ //i<graph.get(v).size() because we want to iterate through all the adjacent vertices of v
             int  adj = graph.get(v).get(i);
             if(!vis[adj]){
                 q.add(adj);
