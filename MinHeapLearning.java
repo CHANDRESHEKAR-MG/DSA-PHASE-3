@@ -6,13 +6,13 @@ public class MinHeapLearning {
 
     public void insert(int value) {
         ensureCapacity();
-        heap[size] = value;
-        int current = size;
+        heap[size] = value;// Insert the new value at the end of the heap
+        int current = size;  //{40, 10, 30, 5, 20, 1};
         size++;
 
-        while (current > 0) {
-            int parent = (current - 1) / 2;
-            if (heap[parent] <= heap[current]) {
+        while (current > 0) {// While the current index is not the root
+            int parent = (current - 1) / 2;// Calculate the parent index
+            if (heap[parent] <= heap[current]) {// If the parent is less than or equal to the current value, the min-heap property is satisfied
                 break;
             }
             swap(parent, current);
@@ -51,7 +51,6 @@ public class MinHeapLearning {
             if (smallerChild == current) {
                 break;
             }
-
             swap(current, smallerChild);
             current = smallerChild;
         }
@@ -64,7 +63,7 @@ public class MinHeapLearning {
 
     private void ensureCapacity() {
         if (size == heap.length) {
-            heap = Arrays.copyOf(heap, heap.length * 2);
+            heap = Arrays.copyOf(heap, heap.length * 2);//if array is full, double the size of the array
         }
     }
 
